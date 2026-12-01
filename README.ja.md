@@ -1,8 +1,8 @@
 # anitabi → Google My Maps
 
-**日本語** · [English](README.md) · [简体中文](README.zh-CN.md) · [한국어](README.ko.md)
+**日本語** · [简体中文](README.md) · [English](README.en.md) · [한국어](README.ko.md)
 
-<!-- translated-from: README.md sha256:328afc1d9022 -->
+<!-- translated-from: README.md sha256:9408631fd868 -->
 
 [anitabi](https://www.anitabi.cn/map) の聖地巡礼マップを **KML** として書き出し、[Google My Maps](https://www.google.com/maps/d/) に読み込んで Google マップ上で眺めるためのツールです。
 
